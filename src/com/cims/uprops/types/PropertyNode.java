@@ -85,9 +85,9 @@ public class PropertyNode extends AbstractMutableTreeTableNode {
 	public Object getValueAt(int column) {
 		switch (column) {
 		case 0:
-			return getKey();
-		case 1:
 			return getType();
+		case 1:
+			return getKey();
 		case 2:
 			if (type.isCollection()) {
 				return new ChildCount(getChildCount());
@@ -103,9 +103,9 @@ public class PropertyNode extends AbstractMutableTreeTableNode {
 	public boolean isEditable(int column) {
 		switch (column) {
 		case 0:
-			return !isInList();
-		case 1:
 			return true;
+		case 1:
+			return !isInList();
 		case 2:
 			return !getAllowsChildren();
 		default:
@@ -117,10 +117,10 @@ public class PropertyNode extends AbstractMutableTreeTableNode {
 	public void setValueAt(Object aValue, int column) {
 		switch (column) {
 		case 0:
-			setKey((String) aValue);
+			setType((PropertyType<?>) aValue);
 			return;
 		case 1:
-			setType((PropertyType<?>) aValue);
+			setKey((String) aValue);
 			return;
 		case 2:
 			setUserObject(aValue);

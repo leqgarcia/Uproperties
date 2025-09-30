@@ -11,9 +11,9 @@ import com.cims.uprops.types.PropertyType;
 
 public class PropertiesTreeTableModel extends DefaultTreeTableModel {
 
-	private static final String[] COLUMN_NAMES = { "Variable", "Type", "Value" };
+	private static final String[] COLUMN_NAMES = { "Type", "Variable", "Value" };
 
-	private static final Class<?>[] COLUMN_CLASSES = { String.class, PropertyType.class, Object.class };
+	private static final Class<?>[] COLUMN_CLASSES = { PropertyType.class, String.class, Object.class };
 
 	private final PropertiesEditorConfig config;
 

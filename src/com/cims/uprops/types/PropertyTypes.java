@@ -84,8 +84,11 @@ public final class PropertyTypes {
 		@Override
 		public PropertyNode fromObject(String key, Object object, PropertiesEditorConfig config) {
 			PropertyNode propertyType = new PropertyNode(key, this, null);
+			int index = 0;
 			for (Entry<?, ?> entry : ((Map<?, ?>) object).entrySet()) {
-				propertyType.add(config.fromObject(entry.getKey().toString(), entry.getValue()));
+				PropertyNode childNode = config.fromObject(entry.getKey().toString(), entry.getValue());
+				propertyType.add(childNode);
+				index++;
 			}
 			return propertyType;
 		}

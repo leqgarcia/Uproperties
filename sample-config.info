@@ -1,17 +1,17 @@
 #Properties saved from Uproperties editor
-#Tue Sep 30 14:20:17 PDT 2025
-EnableSSL=true
-debug=false
-Log=Level\=WARNds
-Memory=Profile\=Extended
-database.name=myapp_db213
+#Tue Sep 30 15:41:40 PDT 2025
 CPUUsage=0.75
-version=2.1.0
-database.host=localhost
-database.ssl=true
-database.port=5432
-MemoryLimit=16.0
-ThreadCount=99
-Region=US-West
-Environment=Production
+EnableSSL=true
+Environment=Staging
+Log=Level\=WARNds
+Memory=Profile\=Extended fast
+MemoryLimit=16.0001
+Region=EU-Central
+ThreadCount=-1000
 applicationName=My Application
+database.host=localhost
+database.name=myapp_db
+database.port=5432123
+database.ssl=true
+debug=true
+version=2.1.0213
