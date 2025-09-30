@@ -1,0 +1,17 @@
+#Properties saved from Uproperties editor
+#Tue Sep 30 14:20:17 PDT 2025
+EnableSSL=true
+debug=false
+Log=Level\=WARNds
+Memory=Profile\=Extended
+database.name=myapp_db213
+CPUUsage=0.75
+version=2.1.0
+database.host=localhost
+database.ssl=true
+database.port=5432
+MemoryLimit=16.0
+ThreadCount=99
+Region=US-West
+Environment=Production
+applicationName=My Application

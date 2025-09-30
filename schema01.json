@@ -1,0 +1,50 @@
+{
+  "MemoryLimit" : {
+    "entries" : [ "1.0", "2.5", "4.0", "8.0", "16.0" ],
+    "default" : "1.0",
+    "type" : "dropdown",
+    "javaType" : "String"
+  },
+  "EnableSSL" : {
+    "entries" : [ "true", "false" ],
+    "default" : "true",
+    "type" : "dropdown",
+    "javaType" : "String"
+  },
+  "ThreadCount" : {
+    "entries" : [ "1", "2", "4", "8", "16", "32" ],
+    "default" : "1",
+    "type" : "dropdown",
+    "javaType" : "String"
+  },
+  "Log Level" : {
+    "entries" : [ "INFO", "WARN", "ERROR", "DEBUG" ],
+    "default" : "INFO",
+    "type" : "dropdown",
+    "javaType" : "String"
+  },
+  "Memory Profile" : {
+    "entries" : [ "Minimal", "Standard", "Extended", "Maximum", "Custom" ],
+    "default" : "Minimal",
+    "type" : "dropdown",
+    "javaType" : "String"
+  },
+  "Environment" : {
+    "entries" : [ "Development", "Staging", "Production" ],
+    "default" : "Development",
+    "type" : "dropdown",
+    "javaType" : "String"
+  },
+  "Region" : {
+    "entries" : [ "US-East", "US-West", "EU-Central", "Asia-Pacific" ],
+    "default" : "US-East",
+    "type" : "dropdown",
+    "javaType" : "String"
+  },
+  "CPUUsage" : {
+    "entries" : [ "0.1", "0.25", "0.5", "0.75", "0.9" ],
+    "default" : "0.1",
+    "type" : "dropdown",
+    "javaType" : "String"
+  }
+}
